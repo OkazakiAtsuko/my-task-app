@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+li {
+  transition: all 0.2s ease-in-out;
+}
+
+/* ViteのデフォルトCSSが残っていると邪魔になるので、
+   基本的にはTailwindの読み込みだけでOKです。 */
